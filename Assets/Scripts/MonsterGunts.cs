@@ -18,7 +18,7 @@ public class MonsterGunts : MonoBehaviour
     private void OnTriggerEnter(Collider other)
     {
         //if(other.gameObject.tag == "Player")
-            PlayGrunt();
+            //PlayGrunt();
     }
 
     void PlayGrunt()
